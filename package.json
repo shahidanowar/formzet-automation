@@ -1,0 +1,10 @@
+{
+    "name": "formzet-x-automation",
+    "version": "1.0.0",
+    "description": "Automated X/Twitter posting for Formzet.com via Novita AI + Buffer",
+    "private": true,
+    "scripts": {
+        "dev": "vercel dev"
+    },
+    "dependencies": {}
+}
